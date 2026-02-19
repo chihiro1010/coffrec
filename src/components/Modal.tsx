@@ -55,7 +55,7 @@ const Modal: React.FC = () => {
       }}
       unmountOnExit
     >
-      <div className="fixed top-0 inset-0 mx-auto mt-3 shadow-lg-top bg-white rounded-t-3xl w-[22rem] h-screen z-20">
+      <div className="fixed inset-0 top-0 z-20 mx-auto mt-3 h-screen w-[22rem] rounded-t-3xl bg-white shadow-lg-top">
         <div className="flex justify-center text-[#c8a99ca2]">
           <div>
             {modalState === "update" ? (
@@ -76,7 +76,7 @@ const Modal: React.FC = () => {
                 onChange={(e) => dispatch(updateBeanBrand(e.target.value))}
                 maxLength={30}
                 placeholder="豆の銘柄"
-                className="rounded-md drop-shadow-md w-64 p-2 ml-3"
+                className="ml-3 w-64 rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
               />
             </div>
             <div className="flex justify-between">
@@ -88,7 +88,7 @@ const Modal: React.FC = () => {
                 />
                 <select
                   name="grinding"
-                  className="rounded-md drop-shadow-md p-2 ml-3 w-20"
+                  className="ml-3 w-20 rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
                   value={grindingState}
                   onChange={(e) => dispatch(updateGrinding(e.target.value))}
                 >
@@ -119,7 +119,7 @@ const Modal: React.FC = () => {
                     dispatch(updateBeanScales(e.target.valueAsNumber))
                   }
                   placeholder="粉量"
-                  className="rounded-md drop-shadow-md w-16 p-2 ml-3"
+                  className="ml-3 w-16 rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
                 />
                 <div className="inline-block ml-2">g</div>
               </div>
@@ -142,7 +142,7 @@ const Modal: React.FC = () => {
                     dispatch(updateWaterScales(e.target.valueAsNumber))
                   }
                   placeholder="湯量"
-                  className="rounded-md drop-shadow-md  appearance-none w-16 p-2 ml-3 focus:ring-2 focus:ring-main"
+                  className="ml-3 w-16 appearance-none rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
                 />
                 <div className="inline-block ml-2">ml</div>
               </div>
@@ -163,7 +163,7 @@ const Modal: React.FC = () => {
                     dispatch(updateCelsius(e.target.valueAsNumber))
                   }
                   placeholder="湯温"
-                  className="rounded-md drop-shadow-md w-16 p-2 ml-3"
+                  className="ml-3 w-16 rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
                 />
                 <div className="inline-block ml-2">℃</div>
               </div>
@@ -175,7 +175,7 @@ const Modal: React.FC = () => {
                 className="inline-block h-10 w-10 align-top"
               />
               <textarea
-                className="rounded-l-m border-black drop-shadow-md p-2 ml-3 w-64 h-32 appearance-none"
+                className="ml-3 h-32 w-64 appearance-none rounded-md border border-[#e8d8d0] p-2 shadow-sm outline-none transition focus:border-main focus:ring-2 focus:ring-[#f2dfd4]"
                 value={memoState}
                 maxLength={1000}
                 placeholder="メモ"

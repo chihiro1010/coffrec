@@ -80,9 +80,9 @@ const ModalButton: React.FC = () => {
           </button>
         </CSSTransition>
       </div>
-      <div className="fixed inset-0 mx-auto h-screen w-full max-w-md">
+      <div className="pointer-events-none fixed inset-0 mx-auto h-screen w-full max-w-md">
         <button
-          className="absolute bottom-28 left-1/2 z-10 -translate-x-1/2"
+          className="pointer-events-auto absolute bottom-28 left-1/2 z-10 -translate-x-1/2"
           onClick={() => dispatch(displayModal("create"))}
         >
           <div className="rounded-full bg-main h-16 w-16 pt-[0.2rem] font-bold text-white shadow-sm hover:bg-[#cdb5ab] text-5xl flex justify-center">

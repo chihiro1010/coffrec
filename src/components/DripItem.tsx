@@ -35,8 +35,11 @@ const DripItem: React.FC<DripItemProps> = ({ dripItem }) => {
             </div>
           </button>
           <button
-            type="submit"
-            onClick={() => dispatch(displayActionDialog(deleteActionItem))}
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              dispatch(displayActionDialog(deleteActionItem));
+            }}
             className="absolute bottom-1 right-2 rounded-md p-1 text-right transition hover:bg-[#f6ece7]"
           >
             <img src={deleteImg} alt="削除ボタン" className="h-4 w-4" />

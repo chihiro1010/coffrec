@@ -7,10 +7,12 @@ import ModalButton from "./components/ModalButton";
 function App() {
   return (
     <>
-      <main>
-        <Header />
+      <main className="min-h-screen bg-gradient-to-b from-[#fff9f5] via-[#fffdfb] to-white text-main">
+        <div className="mx-auto w-full max-w-md">
+          <Header />
+          <Contents />
+        </div>
         <ModalButton />
-        <Contents />
         <Modal />
         <RootDialog />
       </main>

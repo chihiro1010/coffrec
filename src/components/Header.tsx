@@ -2,12 +2,8 @@ import siteLogoImg from "../assets/logo.webp";
 
 const Header: React.FC = () => {
   return (
-    <header className="sticky bg-white top-0 z-10 h-16">
-      <img
-        src={siteLogoImg}
-        alt="サイトロゴ"
-        className="absolute right-1/2 translate-x-1/2 bottom-1/2 translate-y-1/2 h-7"
-      />
+    <header className="sticky top-0 z-10 flex h-16 items-center justify-center border-b border-[#e8d8d0] bg-white/90 px-4 shadow-sm backdrop-blur-sm">
+      <img src={siteLogoImg} alt="サイトロゴ" className="h-7" />
     </header>
   );
 };

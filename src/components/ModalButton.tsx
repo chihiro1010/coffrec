@@ -24,7 +24,7 @@ const ModalButton: React.FC = () => {
 
   return (
     <>
-      <div className="fixed inset-0 mx-auto w-[23rem] h-screen z-30 pointer-events-none">
+      <div className="pointer-events-none fixed inset-0 z-30 mx-auto h-screen w-full max-w-md">
         <CSSTransition
           in={isDisplayModal}
           timeout={500}
@@ -35,7 +35,7 @@ const ModalButton: React.FC = () => {
           unmountOnExit
         >
           <button
-            className="absolute left-1/4 bottom-28 ml-[-2rem] pointer-events-auto"
+            className="pointer-events-auto absolute bottom-28 left-1/2 -translate-x-[4.75rem]"
             onClick={() => {
               dispatch(closeModal());
               dispatch(resetState());
@@ -61,7 +61,7 @@ const ModalButton: React.FC = () => {
           unmountOnExit
         >
           <button
-            className="absolute left-3/4 bottom-28 ml-[-2rem] pointer-events-auto"
+            className="pointer-events-auto absolute bottom-28 left-1/2 translate-x-[0.75rem]"
             onClick={() => {
               dispatch(save({ modalState, dripTimes }));
               dispatch(displayMessageDialog(saveActionItem));
@@ -80,9 +80,9 @@ const ModalButton: React.FC = () => {
           </button>
         </CSSTransition>
       </div>
-      <div className="fixed inset-0 mx-auto w-[23rem] h-screen">
+      <div className="pointer-events-none fixed inset-0 mx-auto h-screen w-full max-w-md">
         <button
-          className="absolute left-[42%] bottom-28 z-10"
+          className="pointer-events-auto absolute bottom-28 left-1/2 z-10 -translate-x-1/2"
           onClick={() => dispatch(displayModal("create"))}
         >
           <div className="rounded-full bg-main h-16 w-16 pt-[0.2rem] font-bold text-white shadow-sm hover:bg-[#cdb5ab] text-5xl flex justify-center">
